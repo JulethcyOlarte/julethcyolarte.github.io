@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+
+    <title>Animal Photography</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="site-title">Animal Photography</div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#gallery">Photos</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <div class="container-fluid">
+
+            <div class="row">
+                <div class="col-sm-12">
+
+                    <img class="hero-image img-fluid"
+                         src="images/otter-hero.jpg"
+                         alt="Otter resting near the water"
+                         height="400"
+                         width="1200">
+
+                </div>
+            </div>
+
+            <div class="row intro-row">
+
+                <div class="col-md-2">
+                    <i class="fa fa-camera" aria-hidden="true"></i>
+                </div>
+
+                <div class="col-md-10">
+
+                    <h1>Welcome to Animal Photography</h1>
+
+                    <p>
+                        The website features photographs of animals
+                        from Pixabay.com. The key to animal photography
+                        is patience. It can take a long time to get
+                        the right lighting and the best view of the
+                        animal. When photographing animals, you do not
+                        have a lot of control... You need to wait for them.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="row" id="gallery">
+
+                <div class="col-sm-12">
+
+                    <h2>Animal Photo Gallery</h2>
+
+                    <div class="gallery">
+
+                        <div class="preview">
+
+                            <img id="preview"
+                                 src="images/otter-800x600.jpg"
+                                 alt="Otter resting near the water"
+                                 height="600"
+                                 width="800">
+
+                        </div>
+
+                        <div class="gallery-thumbnails">
+
+                            <img onclick="document.getElementById('preview').src = this.src; document.getElementById('preview').alt = this.alt;"
+                                 id="img1"
+                                 src="images/otter-800x600.jpg"
+                                 alt="Otter resting near the water">
+
+                            <img onclick="document.getElementById('preview').src = this.src; document.getElementById('preview').alt = this.alt;"
+                                 id="img2"
+                                 src="images/fox-800x600.jpg"
+                                 alt="Red fox in nature">
+
+                            <img onclick="document.getElementById('preview').src = this.src; document.getElementById('preview').alt = this.alt;"
+                                 id="img3"
+                                 src="images/fallow-800x600.jpg"
+                                 alt="Fallow deer outdoors">
+
+                            <img onclick="document.getElementById('preview').src = this.src; document.getElementById('preview').alt = this.alt;"
+                                 id="img4"
+                                 src="images/rabbit-800x600.jpg"
+                                 alt="Rabbit in its natural environment">
+
+                            <img onclick="document.getElementById('preview').src = this.src; document.getElementById('preview').alt = this.alt;"
+                                 id="img5"
+                                 src="images/hedgehog-800x600.jpg"
+                                 alt="Small hedgehog">
+
+                            <img onclick="document.getElementById('preview').src = this.src; document.getElementById('preview').alt = this.alt;"
+                                 id="img6"
+                                 src="images/bison-800x600.jpg"
+                                 alt="Bison standing outdoors">
+
+                            <img onclick="document.getElementById('preview').src = this.src; document.getElementById('preview').alt = this.alt;"
+                                 id="img7"
+                                 src="images/lizard-800x600.jpg"
+                                 alt="Lizard in nature">
+
+                            <img onclick="document.getElementById('preview').src = this.src; document.getElementById('preview').alt = this.alt;"
+                                 id="img8"
+                                 src="images/sheep-800x600.jpg"
+                                 alt="Sheep outdoors">
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+
+        <div class="inner-footer">
+
+            <div class="container-fluid">
+
+                <div class="row">
+
+                    <div class="col-sm-6">
+
+                        <h2>Web Design Exercise</h2>
+
+                        <p>
+                            I created this Animal Photography web page
+                            as a lab exercise for my HTML Fundamentals
+                            course. The images are royalty-free photos
+                            from Pixabay.com. JavaScript was used to
+                            make the photo gallery, and Bootstrap
+                            columns were used for the responsive layout.
+                        </p>
+
+                    </div>
+
+                    <div class="col-sm-6">
+
+                        <h2>Connect with Animal Photography!</h2>
+
+                        <p>
+                            <i class="fa fa-linkedin-square" aria-hidden="true"></i>
+                            LinkedIn
+                        </p>
+
+                        <p>
+                            <i class="fa fa-github" aria-hidden="true"></i>
+                            GitHub
+                        </p>
+
+                        <p>
+                            <i class="fa fa-envelope" aria-hidden="true"></i>
+                            <a href="mailto:julethcy@saintpaulcom">Email Me</a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>
+                <small>&copy; 2026 Julethcy Olarte. All rights reserved.</small>
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
