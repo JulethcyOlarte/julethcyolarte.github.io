@@ -1,0 +1,456 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Play:wght@400;700&display=swap');
+
+/* General */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF9E6;
+    color: #594C52;
+    font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-family: "Play", sans-serif;
+}
+
+p {
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #FFF9E6;
+    text-align: center;
+    padding: 5px 20px;
+}
+
+.logo {
+    max-width: 300px;
+    height: auto;
+}
+
+header h1 {
+    color: #B65F8D;
+    font-size: 2.8em;
+    margin: 0;
+}
+
+header p {
+    color: #76586A;
+    font-size: 1em;
+    margin: 1px ;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #F8BBD9;
+    text-align: center;
+    width: 100%;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 3px;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 18px;
+}
+
+nav a {
+    color: #593D4C;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+nav a:visited {
+    color: #593D4C;
+}
+
+nav a:hover {
+    color: #923459;
+    text-decoration: underline;
+}
+nav a:active {
+    color: #923459;
+}
+
+/* Hero */
+
+.home-hero {
+    background-image: url("images/back.jpeg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.home-hero h1 {
+    background-color:transparent;
+    color: #FFF0A8;
+    font-size: 2.5em;
+    text-align: center;
+    padding: 15px 25px;
+    margin: 0;
+    border-radius: 4px;
+}
+
+/* Main */
+
+main {
+    background-color: #FFF9E6;
+    padding: 30px 45px;
+    min-height: 350px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main h1 {
+    color: #B65F8D;
+    font-size: 2.3em;
+    margin-top: 0;
+}
+
+h2 {
+    background-color: transparent;
+    color: #B65F8D;
+    border-bottom: 2px solid #FFE680;
+    padding: 5px 0 8px;
+    font-size: 1.7em;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #B65F8D;
+    font-size: 1.2em;
+    margin-bottom: 8px;
+}
+
+main ul {
+    line-height: 1.7;
+    padding-left: 25px;
+}
+
+main li {
+    margin-bottom: 5px;
+}
+
+/* Images */
+
+.float-right {
+    float: right;
+    width: 300px;
+    max-width: 42%;
+    height: auto;
+    margin: 5px 0 15px 25px;
+    border: 3px solid #FFD6B5;
+    border-radius: 4px;
+    box-shadow: 2px 2px 6px #F2E4D9;
+}
+
+.float-left {
+    float: left;
+    width: 300px;
+    max-width: 42%;
+    height: auto;
+    margin: 5px 25px 15px 0;
+    border: 3px solid #FFD6B5;
+    border-radius: 4px;
+    box-shadow: 2px 2px 6px #F2E4D9;
+}
+
+.clear-float {
+    clear: both;
+}
+
+main .img-fluid {
+    border: 3px solid #FFD6B5;
+    border-radius: 4px;
+    box-shadow: 2px 2px 6px #F2E4D9;
+}
+
+/* home-links */
+
+.home-links {
+    text-align: center;
+    padding: 25px 0;
+}
+
+.home-links .fa {
+    font-size: 3em;
+    color: #B65F8D;
+}
+
+.home-links h2 {
+    border: none;
+    margin-top: 15px;
+}
+
+.learn-more {
+    display: inline-block;
+    background-color: #F8BBD9;
+    color: #593D4C;
+    padding: 8px 18px;
+    border: 1px solid #B65F8D;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.learn-more:hover {
+    background-color: #FFF0A8;
+    color: #593D4C;
+}
+
+/* Resume */
+
+.resume-paper {
+    background-color: #FFFFFF;
+    border: 1px solid #B0B0B0;
+    border-right: 8px solid #76586A;
+    padding: 1in;
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.15);
+    margin: 30px auto;
+}
+
+.resume-paper p {
+    max-width: 5in;
+}
+/* Links */
+
+main a {
+    color: #76586A;
+}
+
+main a:hover {
+    color: #E58D87;
+}
+
+/* Footer */
+
+footer {
+    width: 100%;
+    margin: 0;
+    padding: 30px 20px;
+    background-color: #76586A;
+    text-align: center;
+    color: #FFF0A8;
+}
+
+footer p {
+    font-size: 0.85em;
+    line-height: 1.5;
+    margin: 8px 0;
+}
+
+footer a {
+    color: #FFF0A8;
+}
+
+footer a:hover {
+    color: #FFFFFF;
+}
+
+.footer1000 {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+footer h3 {
+    color: #FFF0A8;
+}
+
+.footer-icons .fa {
+    font-size: 1.3em;
+    margin-right: 5px;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+}
+
+/* Tablet */
+
+@media only screen and (max-width: 1024px) {
+
+    main {
+        width: 95%;
+    }
+
+    main {
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 2.3em;
+    }
+}
+
+/*Mobile buttons*/
+
+.mobile {
+    display: none;
+}
+
+/* Mobile */
+
+@media only screen and (max-width: 768px) {
+
+    main {
+        width: 100%;
+        margin: 0;
+        border-left: 0;
+        border-right: 0;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    nav ul {
+        padding: 10px;
+    }
+
+    nav li {
+        display: inline-block;
+        margin: 0 8px;
+    }
+
+    .home-hero {
+        min-height: 190px;
+        padding: 15px;
+    }
+
+    .home-hero h1 {
+        font-size: 1.6em;
+        padding: 12px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+
+    .float-right, .float-left {
+        float: none;
+        display: block;
+        width: 300px;
+        max-width: 100%;
+        margin: 15px auto;
+    }
+
+    .home-links .col-md-4 {
+        margin-bottom: 25px;
+    }
+
+    .desktop {
+        display: none;
+    }
+
+    .mobile {
+        display: block;
+        touch-action: manipulation;
+    }
+}
+
+
+/*Game B*/
+
+.myButton {
+    background-color: #F8BBD9;
+    color: #593D4C;
+    border: 2px solid #B65F8D;
+    border-radius: 10px;
+    padding: 12px 25px;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.myButton:hover {
+    background-color: #FFF0A8;
+}
+
+/* Game Controls */
+
+.game-controls {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+/* Responsive */
+
+#game {
+    max-width: 100%;
+}
+
+#game canvas {
+    max-width: 100%;
+    height: auto;
+}
+
+@media only screen and (max-width: 600px) {
+
+    .game-controls {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .myButton {
+        padding: 15px 30px;
+        font-size: 18px;
+        touch-action: none;
+    }
+}
+/* Resume Mobile */
+
+@media only screen and (max-width: 767px) {
+
+    .resume-paper {
+        padding: 20px;
+    }
+
+}
+/* Back to Top */
+
+#myBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    z-index: 99;
+    border: none;
+    background-color: #76586A;
+    color: #FFF0A8;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+#myBtn:hover {
+    background-color: #B65F8D;
+}

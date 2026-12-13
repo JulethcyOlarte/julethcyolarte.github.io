@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+	<meta name="description" content="Welcome to my personal portfolio. Learn about my education, experience, skills, and interests.">
+
+	<title>Julethcy Olarte:: Portfolio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<header>
+        <img src="images/logo-julethcyolarte.png" 
+        alt="Julethcy Olarte logo"
+        height="100" 
+        width="300" 
+        class="img-fluid logo">
+
+    </header>
+
+    <nav>
+       <ul>
+       	<li><a href="index.html">Home</a></li>
+       	<li><a href="resume.html">Resume</a></li>
+       	<li><a href="game.html">Game</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+    </ul>
+</nav>
+
+<div class="home-hero">
+    <h1>My Portfolio!</h1>
+</div>
+
+
+<main>
+
+    <div class="container-fluid">
+
+        <div class="row">
+            <div class="col-sm-12">
+
+                <h2>My Web Development Projects</h2>
+
+                <p>
+                    Here is a project I created while learning
+                    web development at Saint Paul College.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<!-- Animal Photography project section. -->
+
+<div class="row align-items-center">
+
+    <div class="col-md-6">
+
+        <a href="animals/index.html">
+            <img src="animals/images/animals-pview.png"
+            alt="Screenshot of my Animal Photography website"
+            class="img-fluid">
+        </a>
+
+    </div>
+
+    <div class="col-md-6">
+
+        <h2>Animal Photography</h2>
+
+        <p>
+            This website is a photography gallery
+            about animals and nature. I used HTML
+            and CSS to organize the images and
+            create a design inspired by nature.
+        </p>
+
+        <p>
+            For this project, I worked with image
+            sizes, colors, borders, and shadows
+            to create a consistent gallery.
+        </p>
+
+        <a href="animals/index.html"
+        class="learn-more">View Website</a>
+
+    </div>
+
+</div>
+
+<div class="row">
+    <div class="col-sm-12">
+
+        <h2>What I Learned</h2>
+
+    </div>
+</div>
+
+<div class="row home-links">
+
+    <div class="col-md-4">
+
+        <i class="fa fa-code" aria-hidden="true"></i>
+
+        <h2>HTML</h2>
+
+        <p>
+            Organizing content, images, and links
+            on a web page.
+        </p>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <i class="fa fa-paint-brush" aria-hidden="true"></i>
+
+        <h2>CSS</h2>
+
+        <p>
+            Using colors, fonts, borders, and
+            spacing to style a website.
+        </p>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <i class="fa fa-mobile" aria-hidden="true"></i>
+
+        <h2>Responsive Design</h2>
+
+        <p>
+            Learning how to adapt web pages
+            to different screen sizes.
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+
+</main>
+
+<footer>
+
+    <div class="container-fluid">
+
+        <div class="row footer1000">
+
+            <div class="col-sm-6">
+
+                <h3>My Personal Portfolio</h3>
+
+                <p>Julethcy Olarte</p>
+
+                <p>
+                    <a href="https://saintpaul.edu" target="_blank">
+                        Saint Paul College
+                    </a>
+                </p>
+
+            </div>
+
+            <div class="col-sm-6">
+
+                <div class="footer-icons">
+
+                    <h3>Let's Connect!</h3>
+
+                    <p>
+                        <a href="https://www.linkedin.com/in/julethcy-olarte-l%C3%B3pez-4042a82b9" target="_blank">
+                            <i class="fa fa-linkedin-square" aria-hidden="true"></i>
+                            Connect on LinkedIn
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="https://github.com/JulethcyOlarte" target="_blank">
+                            <i class="fa fa-github" aria-hidden="true"></i>
+                            GitHub
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="mailto:julethcy29@outlook.es">
+                            <i class="fa fa-envelope" aria-hidden="true"></i>
+                            Email Me
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <div class="row">
+            <div class="col-sm-12">
+
+                <p><small>&copy; 2026 Julethcy Olarte. All rights reserved.</small></p>
+                <p><small>Back to Top button adapted from <a href="https://www.w3schools.com/howto/howto_js_scroll_to_top.asp">W3Schools</a>.</small></p>
+                
+            </div>
+        </div>
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<button onclick="topFunction()" id="myBtn" title="Go to top" aria-label="Back to top">
+    <i class="fa fa-arrow-up"></i>
+</button>
+
+<script>
+    let mybutton = document.getElementById("myBtn");
+
+    window.onscroll = function() {
+        scrollFunction();
+    };
+
+    function scrollFunction() {
+        if (document.documentElement.scrollTop > 100) {
+            mybutton.style.display = "block";
+        } else {
+            mybutton.style.display = "none";
+        }
+    }
+
+    function topFunction() {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    }
+</script>
+</body>
+</html>
