@@ -188,6 +188,12 @@ main .img-fluid {
     box-shadow: 2px 2px 6px #F2E4D9;
 }
 
+main .cat-animation {
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+}
+
 /* home-links */
 
 .home-links {

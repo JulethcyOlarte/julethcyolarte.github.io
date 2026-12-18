@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-  <meta name="description" content="Welcome to my personal portfolio. Learn about my education, experience, skills, and interests.">
+  <meta name="description" content="Play my Flappy bird game, but instead of a bird, you are playing with Coco (My Cat).">
 
   <title>Julethcy Olarte:: Game</title>
 
@@ -50,13 +50,39 @@
 
   <h1>Flappy Bird Game</h1>
 
-  <p>I made this game using the <a href="https://www.w3schools.com/graphics/game_intro.asp">W3Schools JavaScript tutorial.</a> I changed the background color, obstacles, borders, and buttons to match my portfolio design.</p>
+<div class="row align-items-center">
 
-  <h2> How to play?</h2>
+    <div class="col-sm-9">
 
-  <p>Press and hold the Play button to make the bird fly up. Release the button to make it go down. Try to avoid the obstacles and get the highest score.</p>
+        <p>I made this game using the 
+        <a href="https://www.w3schools.com/graphics/game_intro.asp">
+        W3Schools JavaScript tutorial.</a> 
+        I changed the background color, obstacles, 
+        borders, and buttons to match my portfolio design.</p>
 
-  <div id="game" ></div>
+        <h2>How to play?</h2>
+
+        <p>Press and hold the Play button to make the bird 
+        fly up. Release the button to make it go down. 
+        Try to avoid the obstacles and get the highest score.</p>
+
+    </div>
+
+    <div class="col-sm-3 text-center">
+
+        <img src="images/my-cat.gif"
+             alt="Animated pixel art of my cat Coco"
+             width="150"
+             height="150"
+             class="img-fluid cat-animation">
+
+        <p><small>Meet Coco!</small></p>
+
+    </div>
+
+</div>
+
+<div id="game"></div>
 
   <!-- Desktop -->
   <div class="game-controls desktop">
@@ -94,7 +120,7 @@ PLAY</button>
   
   function startGame() {
 
-      myGamePiece = new component(30, 30, "images/mycat.png", 10, 120, "image");
+      myGamePiece = new component(30, 30, "images/my-cat.gif", 10, 120, "image");
       myGamePiece.gravity = 0.05;
       myScore = new component("30px", "Consolas", "black", 420, 40, "text");
       myGameArea.start();
